@@ -1,0 +1,186 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #f5f5f5;
+  transition: background 0.3s, color 0.3s;
+}
+
+.container {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+/* Form */
+form input,
+form button {
+  margin: 5px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+form button {
+  background: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+form button:hover {
+  background: #0056b3;
+}
+
+/* Controls */
+.controls {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+}
+
+.controls select,
+.controls input {
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th,
+td {
+  padding: 8px;
+  text-align: center;
+}
+
+th {
+  background: #007bff;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+button.delete-btn {
+  background: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  padding: 5px 10px;
+}
+
+button.delete-btn:hover {
+  background: #b52a34;
+}
+
+/* Charts */
+.charts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.chart-card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  padding: 10px;
+  text-align: center;
+}
+
+.chart-card h3 {
+  margin: 0 0 5px;
+  font-size: 1rem;
+  color: #333;
+}
+
+.chart-card canvas {
+  max-width: 250px;
+  margin: 0 auto;
+  filter: drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.15));
+}
+
+/* ---------- Dark mode ---------- */
+body.dark {
+  background: #0f1113;
+  color: #e6eef8;
+}
+
+body.dark .container {
+  background: #121317;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+body.dark .chart-card {
+  background: #181a1c;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.6);
+}
+
+body.dark header h1,
+body.dark .chart-card h3 {
+  color: #fff;
+}
+
+body.dark th {
+  background: #242629;
+  color: #fff;
+}
+
+body.dark td,
+body.dark tr {
+  color: #d7dbe0;
+}
+
+body.dark tr:nth-child(even) {
+  background: #141516;
+}
+
+body.dark input,
+body.dark select {
+  background: #161718;
+  color: #e6eef8;
+  border: 1px solid #2a2a2a;
+}
+
+body.dark input::placeholder {
+  color: #9aa4b2;
+}
+
+body.dark form button {
+  background: #2b6ef6;
+}
+
+body.dark .delete-btn {
+  background: #c34b4b;
+}
+
+body.dark .chart-card canvas {
+  filter: drop-shadow(0px 4px 14px rgba(0, 0, 0, 0.6));
+}
+
+@media (max-width: 700px) {
+  .charts {
+    grid-template-columns: 1fr;
+  }
+}
